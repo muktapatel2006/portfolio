@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mukta Portfolio</title>
+
+<link rel="stylesheet" href="resume.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+  <div class="logo">Computer Science Engineer</div>
+  <nav>
+ <a onclick="showSection('home')">Home</a>
+ <a onclick="showSection('skills')">Skills</a> 
+    <a onclick="showSection('resume')">Resume</a>
+    <a onclick="showSection('certificates')">Certificates</a>
+    <a onclick="showSection('contact')">Contact</a>
+  </nav>
+
+</header>
+<!-- HOME -->
+
+<section id="home" class="hero active">
+
+  <div class="hero-container">
+
+    <!-- LEFT : PHOTO -->
+    <div class="hero-left">
+      <img src="mukta.jpeg" class="profile">
+    </div>
+
+    <!-- RIGHT : HOME + ABOUT -->
+    <div class="hero-right">
+
+      <h1>Mukta Patel</h1>
+      <p>B.Tech CSE | DSA | Web Developer</p>
+
+      <h2>About Me</h2>
+      <p>
+        I am a Computer Science student passionate about Data Structures,
+        Algorithms and Web Development. I enjoy building clean and user-friendly
+        applications and solving coding problems.
+      </p> </div>
+
+   
+
+  </div>
+
+</section>
+<div class="container-grid">
+        <div class="container-box" onclick="showSection('skills')">Skills</div>
+        <!-- <div class="container-box" onclick="showSection('projects')">Projects</div> -->
+        <div class="container-box" onclick="showSection('resume')">Resume</div>
+        <div class="container-box" onclick="showSection('certificates')">Certificates</div>
+        <div class="container-box" onclick="showSection('contact')">Contact</div>
+      </div>
+
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+  <button class="back" onclick="goHome()">⬅ Back</button>
+  <h2>Skills</h2>
+
+  <div class="grid">
+    <div class="box">C</div>
+    <div class="box">C++</div>
+    <div class="box">Java</div>
+    <div class="box">HTML</div>
+    <div class="box">Python</div>
+    <div class="box">CSS</div>
+    <div class="box">JavaScript</div>
+    <div class="box">OOP</div>
+    <div class="box">Problem Solving</div>
+    <div class="box">MySQL</div>
+  </div>
+</section>
+
+<!-- RESUME -->
+<!-- RESUME -->
+<section id="resume" class="section">
+  <button class="back" onclick="goHome()">⬅ Back</button>
+  <h2>Resume</h2>
+
+  <p>You can view or download my resume</p>
+
+  <div class="resume-buttons">
+    <!-- VIEW RESUME -->
+    <a href="resume2.pdf" target="_blank" class="btn view">📄 View Resume</a>
+
+    <!-- DOWNLOAD RESUME -->
+    <a href="resume2.pdf" download class="btn download">⬇ Download Resume</a>
+  </div>
+</section>
+
+<!-- CERTIFICATES -->
+<section id="certificates" class="section">
+  <button class="back" onclick="goHome()">⬅ Back</button>
+  <h2>Certificates</h2>
+
+  <div class="grid">
+    <div class="box"><a href="iste membership cerficate.pdf" target="_blank">ISTE membership certificate</a></div>
+    <div class="box"><a href="ieaw certificate.pdf" target="_blank">IEAW certificate</a></div>
+    <div class="box"><a href="oracle.pdf" target="_blank">Oracle</a></div>
+        <div class="box"><a href="entity relationship certificate.pdf" target="_blank">ER Diagram Certificate</a></div>
+    <div class="box"><a href="java completion certificate.pdf" target="_blank">Java Spring completion</a></div>
+    <div class="box"><a href="nosql certificate.pdf" target="_blank">NoSQL certificate</a></div>
+    <div class="box"><a href="Mango.jpg" target="_blank">MOngoDB certificate</a></div>
+    <div class="box"><a href="redHat certificate.pdf" target="_blank">RedHat certificate</a></div>
+
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <button class="back" onclick="goHome()">⬅ Back</button>
+  <h2>Contact</h2>
+
+  <div class="grid">
+
+    <div class="box">📞 +91-6306285760</div>
+
+    <div class="box">
+      📧 <a href="muktapatel151202@gmail.com">Email_id</a>
+    </div>
+
+    <div class="box">
+      <a href="https://www.linkedin.com/in/mukta-patel" target="_blank">
+        🔗 LinkedIn
+      </a>
+    </div>
+
+    <div class="box">
+      <a href="https://github.com/muktapatel2006" target="_blank">
+        💻 GitHub
+      </a>
+    </div>
+
+    <div class="box">
+      <a href="https://leetcode.com/u/mWsBbzdYC6/" target="_blank">
+        🧠 LeetCode
+      </a>
+    </div>
+
+    <div class="box">
+      <a href="https://www.hackerrank.com/profile/muktapatel151202" target="_blank">
+        🏆 HackerRank
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+<script src="resume.js"></script>
+</body>
+</html>
